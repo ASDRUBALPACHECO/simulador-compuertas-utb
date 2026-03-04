@@ -1,0 +1,108 @@
+/* ============================================================
+   PartialResults.css
+   Estilos de la barra inferior de resultados parciales.
+   ============================================================ */
+
+.partial-results {
+  background:   #060d06;
+  border-top:   1px solid #00ff2215;
+  padding:      7px 14px;
+  overflow-x:   auto;
+  flex-shrink:  0;
+}
+
+.partial-results-title {
+  font-size:      7px;
+  color:          #2a4a2a;
+  letter-spacing: 2px;
+  margin-bottom:  6px;
+}
+
+.partial-results-row {
+  display:     flex;
+  gap:         14px;
+  flex-wrap:   nowrap;
+  align-items: flex-start;
+}
+
+/* Columna de un nivel */
+.partial-level {
+  flex-shrink: 0;
+}
+
+.partial-level-header {
+  font-size:      7px;
+  letter-spacing: 1px;
+  margin-bottom:  4px;
+  padding-bottom: 2px;
+}
+
+.partial-gate-row {
+  display: flex;
+  gap:     4px;
+}
+
+/* Tarjeta de una compuerta */
+.partial-gate-card {
+  border-radius: 4px;
+  padding:       3px 7px;
+  display:       flex;
+  flex-direction: column;
+  align-items:   center;
+  min-width:     32px;
+}
+
+.partial-gate-id {
+  font-size: 6px;
+}
+
+.partial-gate-ff {
+  font-size:   8px;
+  font-weight: bold;
+  margin:      2px 0;
+}
+
+.partial-gate-led {
+  width:         8px;
+  height:        8px;
+  border-radius: 50%;
+  margin:        2px 0;
+}
+
+.partial-gate-val {
+  font-size:   12px;
+  font-weight: bold;
+}
+
+/* Resultado total */
+.partial-total {
+  margin-left:   auto;
+  flex-shrink:   0;
+  border-radius: 6px;
+  padding:       5px 14px;
+  display:       flex;
+  align-items:   center;
+  gap:           8px;
+}
+
+.partial-total-led {
+  width:         13px;
+  height:        13px;
+  border-radius: 50%;
+}
+
+.partial-total-label {
+  font-size:      7px;
+  color:          #4a6a4a;
+  letter-spacing: 1px;
+}
+
+.partial-total-value {
+  font-size:   24px;
+  font-weight: bold;
+  line-height: 1;
+}
+
+.partial-total-state {
+  font-size: 9px;
+}

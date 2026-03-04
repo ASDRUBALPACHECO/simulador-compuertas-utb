@@ -1,0 +1,212 @@
+/* ============================================================
+   FlipFlop.css
+   Estilos del panel de control del Flip-Flop SR.
+   ============================================================ */
+
+.ff-panel {
+  background:    #0c0c1a;
+  border-radius: 7px;
+  padding:       10px 12px;
+  transition:    all 0.3s;
+}
+
+/* Encabezado */
+.ff-header {
+  display:         flex;
+  justify-content: space-between;
+  align-items:     center;
+}
+
+.ff-title {
+  font-size:      9px;
+  color:          #a855f7;
+  letter-spacing: 2px;
+  font-weight:    bold;
+}
+
+.ff-bonus {
+  font-size:    7px;
+  color:        #443355;
+  margin-left:  5px;
+}
+
+.ff-toggle-btn {
+  padding:       3px 10px;
+  border-radius: 10px;
+  font-size:     8px;
+  font-weight:   bold;
+  transition:    all 0.2s;
+}
+
+/* Cuerpo */
+.ff-body {
+  margin-top: 10px;
+}
+
+/* Punto de insercion */
+.ff-attachment {
+  background:    #090918;
+  border:        1px solid #a855f730;
+  border-radius: 5px;
+  padding:       8px 9px;
+  margin-bottom: 9px;
+}
+
+.ff-attachment-label {
+  font-size:      7px;
+  color:          #5a3a88;
+  letter-spacing: 1px;
+  margin-bottom:  5px;
+}
+
+.ff-target-display {
+  padding:       5px 8px;
+  border-radius: 4px;
+  margin-bottom: 6px;
+  font-size:     8px;
+  line-height:   1.6;
+}
+
+.ff-target-sub {
+  font-size: 7px;
+  color:     #7755aa;
+}
+
+.ff-attachment-actions {
+  display: flex;
+  gap:     5px;
+}
+
+.ff-select-btn {
+  flex:          1;
+  padding:       6px 0;
+  border-radius: 4px;
+  font-size:     8px;
+  font-weight:   bold;
+  transition:    all 0.15s;
+}
+
+.ff-remove-btn {
+  padding:       6px 8px;
+  border-radius: 4px;
+  font-size:     8px;
+  background:    #1a0000;
+  color:         #ff6666;
+  border:        1px solid #ff444430;
+}
+
+.ff-pick-hint {
+  margin-top:    6px;
+  padding:       5px 8px;
+  border-radius: 4px;
+  background:    #180a28;
+  border:        1px dashed #a855f766;
+  font-size:     7px;
+  color:         #a855f7;
+  line-height:   1.8;
+}
+
+/* Entradas S / R */
+.ff-inputs {
+  display:         flex;
+  gap:             10px;
+  justify-content: center;
+  margin-bottom:   9px;
+}
+
+.ff-input-group {
+  text-align: center;
+}
+
+.ff-input-name {
+  font-size:     7px;
+  color:         #554466;
+  margin-bottom: 3px;
+}
+
+.ff-input-btn {
+  width:         50px;
+  height:        50px;
+  border-radius: 7px;
+  font-size:     22px;
+  font-weight:   bold;
+  transition:    all 0.15s;
+}
+
+.ff-input-key {
+  font-size:   10px;
+  font-weight: bold;
+  margin-top:  3px;
+}
+
+/* Salidas Q / Qn */
+.ff-outputs {
+  display:               grid;
+  grid-template-columns: 1fr 1fr;
+  gap:                   6px;
+  margin-bottom:         7px;
+}
+
+.ff-output-card {
+  background:    #07070f;
+  border-radius: 4px;
+  padding:       6px;
+  text-align:    center;
+}
+
+.ff-output-label {
+  font-size:     10px;
+  color:         #4a4a5a;
+  margin-bottom: 2px;
+}
+
+.ff-output-error {
+  font-size: 18px;
+  color:     #ff3333;
+}
+
+.ff-output-led {
+  width:         10px;
+  height:        10px;
+  border-radius: 50%;
+  margin:        3px auto;
+}
+
+.ff-output-value {
+  font-size:   18px;
+  font-weight: bold;
+}
+
+/* Estado */
+.ff-state {
+  padding:       5px 8px;
+  border-radius: 4px;
+  text-align:    center;
+  font-size:     8px;
+  margin-bottom: 8px;
+}
+
+/* Tabla de verdad */
+.ff-truth-table {
+  font-size:   7px;
+  line-height: 1.9;
+}
+
+.ff-truth-title {
+  color:          #3a5a5a;
+  letter-spacing: 1px;
+  margin-bottom:  3px;
+}
+
+.ff-truth-row {
+  display: flex;
+  gap:     6px;
+}
+
+.ff-truth-row span {
+  min-width: 16px;
+}
+
+.ff-truth-state {
+  color: #3a5a4a;
+}

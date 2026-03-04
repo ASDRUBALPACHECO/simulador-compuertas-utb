@@ -1,0 +1,79 @@
+/* ============================================================
+   Header.css
+   Estilos de la barra superior de la aplicacion.
+   ============================================================ */
+
+.app-header {
+  display:         flex;
+  align-items:     center;
+  justify-content: space-between;
+  gap:             12px;
+  background:      #060e06;
+  border-bottom:   1px solid #00ff2222;
+  padding:         6px 18px;
+  flex-shrink:     0;
+}
+
+/* Bloque de titulo */
+.header-title {}
+
+.header-institution {
+  font-size:      7px;
+  color:          #263826;
+  letter-spacing: 3px;
+  margin-bottom:  2px;
+}
+
+.header-name {
+  font-size:   17px;
+  font-weight: 900;
+  color:       #00ff88;
+  letter-spacing: 3px;
+  text-shadow: 0 0 20px #00ff8855;
+}
+
+/* Badge de resultado final */
+.header-result-badge {
+  display:      flex;
+  align-items:  center;
+  gap:          10px;
+  border-radius: 8px;
+  padding:      5px 18px;
+  transition:   all 0.2s;
+}
+
+.header-result-led {
+  width:         16px;
+  height:        16px;
+  border-radius: 50%;
+  flex-shrink:   0;
+}
+
+.header-result-label {
+  font-size:      7px;
+  color:          #4a6a4a;
+  letter-spacing: 2px;
+  margin-bottom:  2px;
+}
+
+.header-result-value {
+  font-size:   28px;
+  font-weight: bold;
+  line-height: 1;
+}
+
+.header-result-state {
+  font-size: 9px;
+}
+
+/* Creditos */
+.header-credits {
+  font-size:   7px;
+  text-align:  right;
+  line-height: 2.2;
+}
+
+.header-credits-text {
+  color:       #00ff44;
+  font-weight: bold;
+}

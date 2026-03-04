@@ -1,0 +1,71 @@
+/* ============================================================
+   index.css
+   Estilos globales, variables CSS y reset base.
+   ============================================================ */
+
+/* ── Variables globales ────────────────────────────────────── */
+:root {
+  --bg-base:        #050c05;
+  --bg-panel:       #0a140a;
+  --bg-sidebar:     #070d07;
+  --bg-canvas:      #030a03;
+  --border-green:   #00ff2218;
+  --green-primary:  #00ff88;
+  --green-bright:   #00ff44;
+  --red-primary:    #ff4444;
+  --text-dim:       #c8ffc8;
+  --text-muted:     #3a5a3a;
+  --font-mono:      'Courier New', Courier, monospace;
+}
+
+/* ── Reset ──────────────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  background:  var(--bg-base);
+  color:       var(--text-dim);
+  font-family: var(--font-mono);
+  font-size:   13px;
+}
+
+/* ── Scrollbar personalizada ─────────────────────────────────── */
+::-webkit-scrollbar {
+  width:  6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #040a04;
+}
+
+::-webkit-scrollbar-thumb {
+  background:    #1a3a1a;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2a5a2a;
+}
+
+/* ── Botones base ────────────────────────────────────────────── */
+button {
+  cursor:      pointer;
+  font-family: var(--font-mono);
+  transition:  all 0.12s ease;
+  outline:     none;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}

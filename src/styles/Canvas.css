@@ -1,0 +1,11 @@
+/* ============================================================
+   Canvas.css
+   Estilos del area del canvas SVG del circuito.
+   ============================================================ */
+
+.canvas-wrapper {
+  flex:       1;
+  background: #030a03;
+  overflow-x: auto;
+  overflow-y: auto;
+}
